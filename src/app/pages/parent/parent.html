@@ -1,0 +1,36 @@
+<input #myInput type="text" />
+<button (click)="focusInput()">Focus</button>
+<app-child></app-child>
+<button (click)="callChild()">Call Child</button>
+
+
+
+
+<!-- static: false (standard)
+Bruges når elementet er inde i *ngIf, *ngFor
+
+Først tilgængelig i ngAfterViewInit
+
+static: true
+Bruges hvis elementet altid findes
+
+Tilgængelig allerede i ngOnInit
+
+I moderne Angular behøver man sjældent angive det manuelt.
+
+Hvornår bør man bruge @ViewChild?
+Når du:
+
+Skal styre fokus
+
+Skal integrere tredjepartsbiblioteker
+
+Skal kalde metode på child component
+
+Skal måle elementers størrelse
+
+Undgå det hvis:
+
+Det kan løses med @Input() / @Output()
+
+Det bryder komponent-arkitektur -->
